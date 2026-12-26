@@ -1,11 +1,8 @@
 from flask import Flask, request, jsonify, render_template
 import replicate
-import os
 
 app = Flask(__name__)
 
-# Set your Replicate API key
-os.environ["REPLICATE_API_TOKEN"] = 'r8_U73XchgXHaxTZrh5jrdGqnV4WZEKiqW2z2Nyx'  # Replace with your actual API key
 
 MODEL_ID = 'bingbangboom-lab/flux-dreamscape'
 MODEL_VERSION = 'b761fa16918356ee07f31fad9b0d41d8919b9ff08f999e2d298a5a35b672f47e'
